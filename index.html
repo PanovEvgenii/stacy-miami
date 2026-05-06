@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070604" />
+    <meta name="description" content="Stacy private access links." />
+    <meta property="og:title" content="Stacy" />
+    <meta property="og:description" content="Private access." />
+    <meta property="og:type" content="website" />
+    <title>Stacy</title>
+    <link rel="preload" href="assets/background.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <div class="scene-bg" aria-hidden="true"></div>
+      <div class="scene-veil" aria-hidden="true"></div>
+
+      <section class="content" data-i18n-aria="linksLabel">
+        <p class="eyebrow" data-i18n="eyebrow">private access</p>
+        <h1>Stacy</h1>
+
+        <div class="link-grid">
+          <button
+            class="link-tile fanvue-tile"
+            type="button"
+            id="fanvueButton"
+            aria-haspopup="dialog"
+            aria-controls="ageDialog"
+          >
+            <span class="tile-image tile-image--locked" aria-hidden="true"></span>
+            <span class="tile-overlay" aria-hidden="true"></span>
+            <span class="age-mark" aria-hidden="true">18+</span>
+            <span class="tile-copy">
+              <span class="tile-kicker" id="fanvueKicker" data-i18n="fanvueLockedKicker">закрытый вход</span>
+              <span class="tile-title" id="fanvueTitle" data-i18n="fanvueLockedTitle">Fanvue</span>
+            </span>
+          </button>
+
+          <a
+            class="link-tile telegram-tile"
+            href="https://t.me/+sWIekAl0YBMxNWVh"
+            id="telegramLink"
+          >
+            <span class="tile-image" aria-hidden="true"></span>
+            <span class="tile-overlay" aria-hidden="true"></span>
+            <span class="tile-copy">
+              <span class="tile-kicker" data-i18n="telegramKicker">канал</span>
+              <span class="tile-title" data-i18n="telegramTitle">Telegram</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <div class="whisper-board" id="whisperBoard" aria-hidden="true"></div>
+
+      <footer class="metrics-bar" aria-live="polite">
+        <span data-i18n="counterLabel">переходов за месяц</span>
+        <strong id="visitCount">0</strong>
+      </footer>
+    </main>
+
+    <dialog class="age-dialog" id="ageDialog" aria-labelledby="ageTitle">
+      <div class="dialog-inner">
+        <h2 id="ageTitle">18+</h2>
+        <div class="dialog-actions">
+          <button type="button" class="dialog-button dialog-button--primary" id="confirmAge" data-i18n="confirmAge">
+            Да, мне есть 18+
+          </button>
+          <button type="button" class="dialog-button" id="denyAge" data-i18n="denyAge">Мне нет 18+</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
